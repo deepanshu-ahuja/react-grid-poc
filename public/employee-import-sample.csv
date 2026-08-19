@@ -1,0 +1,4 @@
+name,email,department,role,location,salary,startDate,status
+Ananya Mehta,ananya.bulk@example.com,Engineering,Frontend Engineer,Bengaluru,108000,2026-06-15,Active
+Rohan Kapoor,rohan.bulk@example.com,Product,Product Analyst,Gurugram,92000,2026-07-01,Active
+Meera Iyer,meera.bulk@example.com,Design,UX Designer,Mumbai,98000,2026-05-20,On leave
